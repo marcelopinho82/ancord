@@ -1,6 +1,6 @@
 {
-  "current_index": 649,
-  "current_video": "302218.mp4",
+  "current_index": 665,
+  "current_video": "302303.mp4",
   "offset_seconds": 0,
   "hours_per_day": 2.0,
   "days_per_week": 5,
@@ -67,6 +67,11 @@
       "date": "2026-12-14",
       "ts": "2026-12-14T01:45:45",
       "completed": 168275
+    },
+    {
+      "date": "2026-12-16",
+      "ts": "2026-12-16T01:23:21",
+      "completed": 171494
     }
   ]
 }
